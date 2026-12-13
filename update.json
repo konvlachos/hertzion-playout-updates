@@ -1,8 +1,8 @@
 {
- "version": "2.0.6",
+ "version": "2.0.7",
  "date": "2026-12-13",
  "notes": {
-  "en": "Sound pages: every explanation stays next to its own switch. In 2.0.5 some texts fell into the other column, beside an unrelated control (Stereo: the text of “Width limit on already wide recordings” stood under Stereo width).",
-  "el": "Σελίδες ήχου: κάθε εξήγηση μένει δίπλα στον δικό της διακόπτη. Στην 2.0.5 κάποια κείμενα έπεφταν στην άλλη στήλη, δίπλα σε άσχετο χειριστήριο (Στέρεο: το κείμενο του «Όριο εύρους σε ήδη πλατιές ηχογραφήσεις» βρισκόταν κάτω από το Στερεοφωνικό εύρος)."
+  "en": "Fixed: the Low-mid bands control (600–1500 Hz, Sound setup → Bands & equaliser) offered −6 to +6 dB, but only −3 to +3 dB is kept; a larger value was quietly cut to ±3 dB. The control now offers exactly what is kept. A check of all 84 sound controls found no other mismatch: every one reaches the sound.",
+  "el": "Διόρθωση: το χειριστήριο Ζώνες χαμηλών μεσαίων (600–1500 Hz, Ρύθμιση ήχου → Ζώνες & ισοσταθμιστής) πρόσφερε −6 έως +6 dB, αλλά κρατιούνται μόνο −3 έως +3 dB· μια μεγαλύτερη τιμή κοβόταν σιωπηλά στα ±3 dB. Τώρα προσφέρει ακριβώς ό,τι κρατιέται. Ένας έλεγχος και των 84 χειριστηρίων ήχου δεν βρήκε άλλη αναντιστοιχία: όλα φτάνουν στον ήχο."
  }
 }
