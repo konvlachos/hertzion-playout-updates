@@ -1,8 +1,8 @@
 {
- "version": "2.0.8",
+ "version": "2.0.9",
  "date": "2026-12-13",
  "notes": {
-  "en": "Cleaner Streaming Clean and News & Talk: the smooth final limiter of 2.0.3 in these two as well. Measured on the streams (20 songs at −11 LUFS): about 3 dB less distortion on the bass and 11 dB less at 1 kHz, voices a little steadier, 0.2 dB less loud. On speech through an FM transmitter: about 3 dB less on the bass and 12 dB less at 1 kHz, 0.5 dB less loud. Flat stays neutral. A station on an unedited copy gets it by itself; edited sounds and own sounds stay as they are.",
-  "el": "Πιο καθαρά Streaming Clean και News & Talk: ο ομαλός τελικός περιοριστής της 2.0.3 και σε αυτά τα δύο. Μετρημένα στα streams (20 τραγούδια στα −11 LUFS): περίπου 3 dB λιγότερη παραμόρφωση στα μπάσα και 11 dB λιγότερη στο 1 kHz, οι φωνές λίγο πιο σταθερές, 0,2 dB λιγότερη ένταση. Στην ομιλία μέσα από πομπό FM: περίπου 3 dB λιγότερη στα μπάσα και 12 dB λιγότερη στο 1 kHz, 0,5 dB λιγότερη ένταση. Το Flat μένει ουδέτερο. Ένας σταθμός σε αμετάβλητο αντίγραφο το παίρνει μόνος του· οι επεξεργασμένοι και οι δικοί του ήχοι μένουν όπως είναι."
+  "en": "Cleaner highs on FM with almost the same air: a new FM highs protection, Smart Bright (Settings → Sound cards), puts Smart's three bands together with Bright's clipper with more room. Measured on 20 songs through a transmitter that adds 50 µs, FM Pro: about 5 dB less distortion at 5 and 10 kHz (cymbals and the “s”) than Bright, the air on loud bright passages 3.19 instead of 3.25, the same loudness and kick. Automatic now gives the built-in sounds Smart Bright; a station that chose a mode by hand keeps it, and Bright stays selectable.",
+  "el": "Πιο καθαρά πρίμα στο FM με σχεδόν τον ίδιο «αέρα»: μια νέα προστασία πρίμων FM, η Έξυπνη Λαμπερή (Ρυθμίσεις → Κάρτες ήχου), βάζει τις τρεις ζώνες της Έξυπνης μαζί με τον clipper της Λαμπερής με περισσότερο περιθώριο. Μετρημένα σε 20 τραγούδια μέσα από πομπό που προσθέτει 50 µs, FM Pro: περίπου 5 dB λιγότερη παραμόρφωση στα 5 και 10 kHz (πιατίνια και «σ») από τη Λαμπερή, ο «αέρας» στα δυνατά, φωτεινά σημεία 3,19 αντί για 3,25, ίδια ένταση και ίδιο kick. Η Αυτόματη δίνει πλέον στους ενσωματωμένους ήχους την Έξυπνη Λαμπερή· ένας σταθμός που διάλεξε τρόπο με το χέρι τον κρατά, και η Λαμπερή μένει διαθέσιμη."
  }
 }
