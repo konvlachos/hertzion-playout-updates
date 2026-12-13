@@ -1,8 +1,8 @@
 {
- "version": "2.0.7",
+ "version": "2.0.8",
  "date": "2026-12-13",
  "notes": {
-  "en": "Fixed: the Low-mid bands control (600–1500 Hz, Sound setup → Bands & equaliser) offered −6 to +6 dB, but only −3 to +3 dB is kept; a larger value was quietly cut to ±3 dB. The control now offers exactly what is kept. A check of all 84 sound controls found no other mismatch: every one reaches the sound.",
-  "el": "Διόρθωση: το χειριστήριο Ζώνες χαμηλών μεσαίων (600–1500 Hz, Ρύθμιση ήχου → Ζώνες & ισοσταθμιστής) πρόσφερε −6 έως +6 dB, αλλά κρατιούνται μόνο −3 έως +3 dB· μια μεγαλύτερη τιμή κοβόταν σιωπηλά στα ±3 dB. Τώρα προσφέρει ακριβώς ό,τι κρατιέται. Ένας έλεγχος και των 84 χειριστηρίων ήχου δεν βρήκε άλλη αναντιστοιχία: όλα φτάνουν στον ήχο."
+  "en": "Cleaner Streaming Clean and News & Talk: the smooth final limiter of 2.0.3 in these two as well. Measured on the streams (20 songs at −11 LUFS): about 3 dB less distortion on the bass and 11 dB less at 1 kHz, voices a little steadier, 0.2 dB less loud. On speech through an FM transmitter: about 3 dB less on the bass and 12 dB less at 1 kHz, 0.5 dB less loud. Flat stays neutral. A station on an unedited copy gets it by itself; edited sounds and own sounds stay as they are.",
+  "el": "Πιο καθαρά Streaming Clean και News & Talk: ο ομαλός τελικός περιοριστής της 2.0.3 και σε αυτά τα δύο. Μετρημένα στα streams (20 τραγούδια στα −11 LUFS): περίπου 3 dB λιγότερη παραμόρφωση στα μπάσα και 11 dB λιγότερη στο 1 kHz, οι φωνές λίγο πιο σταθερές, 0,2 dB λιγότερη ένταση. Στην ομιλία μέσα από πομπό FM: περίπου 3 dB λιγότερη στα μπάσα και 12 dB λιγότερη στο 1 kHz, 0,5 dB λιγότερη ένταση. Το Flat μένει ουδέτερο. Ένας σταθμός σε αμετάβλητο αντίγραφο το παίρνει μόνος του· οι επεξεργασμένοι και οι δικοί του ήχοι μένουν όπως είναι."
  }
 }
