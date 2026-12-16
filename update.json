@@ -1,8 +1,8 @@
 {
- "version": "2.1.4",
+ "version": "2.1.4.1",
  "date": "2026-12-16",
  "notes": {
-  "en": "Transmitter guard: a rise of the headroom must cut the crackle on the loudest peaks at least in half. When the crackle goes on as before, the rise is taken back and the guard waits a day (an off-air event says so): the crackle then comes from a link, the transmitter or the reception, and more headroom would only make the station quieter. Settings → Sound → Sound cards shows what the guard is doing now.",
-  "el": "Φύλακας πομπού: μια αύξηση του περιθωρίου πρέπει να κόβει τουλάχιστον στο μισό το τρίξιμο στις πιο δυνατές κορυφές. Όταν το τρίξιμο συνεχίζεται όπως πριν, η αύξηση αναιρείται και ο φύλακας περιμένει μία μέρα (το λέει ένα συμβάν εκπομπής): τότε το τρίξιμο έρχεται από μια ζεύξη, τον πομπό ή τη λήψη, και περισσότερο περιθώριο θα έκανε απλώς τον σταθμό πιο σιγανό. Ρυθμίσεις → Ήχος → Κάρτες ήχου δείχνει τι κάνει τώρα ο φύλακας."
+  "en": "Find moved files: a song moved or renamed inside the music folder is found in its new place by “Check files” and the nightly check, and stays the same song with its category, cue points, plays and schedule (before, it was switched off as missing and came back as a new song when its folder was imported). Importing a folder after a move links the moved songs first; a second copy imported earlier is merged when it has the same length and nothing else uses it. Jazler songs whose files were not on this disk at import are linked when the files appear. Songs found again go back on (or off) as they were.",
+  "el": "Εύρεση μετακινημένων αρχείων: ένα τραγούδι που μετακινήθηκε ή μετονομάστηκε μέσα στον φάκελο μουσικής βρίσκεται στη νέα του θέση από τον «Έλεγχο αρχείων» και τον νυχτερινό έλεγχο, και μένει το ίδιο τραγούδι με την κατηγορία, τα σημεία cue, τις μεταδόσεις και το πρόγραμμά του (πριν, έκλεινε ως χαμένο και επέστρεφε ως νέο τραγούδι όταν εισαγόταν ο φάκελός του). Η εισαγωγή φακέλου μετά από μετακίνηση συνδέει πρώτα τα μετακινημένα τραγούδια· ένα δεύτερο αντίγραφο που εισήχθη νωρίτερα συγχωνεύεται όταν έχει την ίδια διάρκεια και δεν το χρησιμοποιεί τίποτε άλλο. Τραγούδια του Jazler των οποίων τα αρχεία δεν ήταν σε αυτόν τον δίσκο κατά την εισαγωγή συνδέονται όταν εμφανιστούν τα αρχεία. Τα τραγούδια που βρέθηκαν ξανά γίνονται πάλι ενεργά (ή ανενεργά) όπως ήταν."
  }
 }
