@@ -1,8 +1,8 @@
 {
- "version": "2.1.4.5",
+ "version": "2.1.4.6",
  "date": "2026-12-16",
  "notes": {
-  "en": "A category added or renamed to a name that exists already now says so (“a category with this name exists already”) instead of a server error; the same for other entries that must be unique.",
-  "el": "Μια κατηγορία που προστίθεται ή μετονομάζεται σε όνομα που υπάρχει ήδη το λέει πλέον («υπάρχει ήδη κατηγορία με αυτό το όνομα») αντί για σφάλμα διακομιστή· το ίδιο και για άλλες καταχωρίσεις που πρέπει να είναι μοναδικές."
+  "en": "The licence agreement now names the licensor in full (address in Livadeia, VAT number, contact e-mail) and the courts of Livadeia. Still version 1.0: a station that accepted it does not have to accept it again.",
+  "el": "Η σύμβαση άδειας αναφέρει πλέον πλήρως τον δικαιοπάροχο (διεύθυνση στη Λιβαδειά, ΑΦΜ, e-mail επικοινωνίας) και τα δικαστήρια της Λιβαδειάς. Παραμένει έκδοση 1.0: ένας σταθμός που την έχει αποδεχτεί δεν χρειάζεται να την αποδεχτεί ξανά."
  }
 }
