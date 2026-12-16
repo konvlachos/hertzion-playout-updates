@@ -1,8 +1,8 @@
 {
- "version": "2.1.4.1",
+ "version": "2.1.4.2",
  "date": "2026-12-16",
  "notes": {
-  "en": "Find moved files: a song moved or renamed inside the music folder is found in its new place by “Check files” and the nightly check, and stays the same song with its category, cue points, plays and schedule (before, it was switched off as missing and came back as a new song when its folder was imported). Importing a folder after a move links the moved songs first; a second copy imported earlier is merged when it has the same length and nothing else uses it. Jazler songs whose files were not on this disk at import are linked when the files appear. Songs found again go back on (or off) as they were.",
-  "el": "Εύρεση μετακινημένων αρχείων: ένα τραγούδι που μετακινήθηκε ή μετονομάστηκε μέσα στον φάκελο μουσικής βρίσκεται στη νέα του θέση από τον «Έλεγχο αρχείων» και τον νυχτερινό έλεγχο, και μένει το ίδιο τραγούδι με την κατηγορία, τα σημεία cue, τις μεταδόσεις και το πρόγραμμά του (πριν, έκλεινε ως χαμένο και επέστρεφε ως νέο τραγούδι όταν εισαγόταν ο φάκελός του). Η εισαγωγή φακέλου μετά από μετακίνηση συνδέει πρώτα τα μετακινημένα τραγούδια· ένα δεύτερο αντίγραφο που εισήχθη νωρίτερα συγχωνεύεται όταν έχει την ίδια διάρκεια και δεν το χρησιμοποιεί τίποτε άλλο. Τραγούδια του Jazler των οποίων τα αρχεία δεν ήταν σε αυτόν τον δίσκο κατά την εισαγωγή συνδέονται όταν εμφανιστούν τα αρχεία. Τα τραγούδια που βρέθηκαν ξανά γίνονται πάλι ενεργά (ή ανενεργά) όπως ήταν."
+  "en": "Break opener and closer: Commercials → Ad break times → a jingle category for the break’s opener and one for its closer. They play before the first ad and after the last, only when the break has ads (an empty break leaves no jingle hanging), in fixed breaks and in the breaks of hour flows, and move with the break when it is moved to its time on air.",
+  "el": "Εισαγωγή και κλείσιμο διαλείμματος: Διαφημίσεις → Ώρες διαφημιστικών διαλειμμάτων → μια κατηγορία jingle για την εισαγωγή του διαλείμματος και μία για το κλείσιμό του. Παίζουν πριν από την πρώτη διαφήμιση και μετά την τελευταία, μόνο όταν το διάλειμμα έχει διαφημίσεις (ένα άδειο διάλειμμα δεν αφήνει jingle στον αέρα), στα σταθερά διαλείμματα και στα διαλείμματα των ροών ώρας, και μετακινούνται μαζί με το διάλειμμα όταν αυτό πηγαίνει στην ώρα του."
  }
 }
