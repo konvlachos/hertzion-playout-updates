@@ -1,8 +1,8 @@
 {
- "version": "2.1.5",
- "date": "2026-12-16",
+ "version": "2.1.5.1",
+ "date": "2026-12-17",
  "notes": {
-  "en": "Downloads (Scheduling → Timed actions → Downloads): news or any file from a web or FTP address, fetched a few minutes before the hour and played from an hour flow (File item, with a music bed if you like). Only a NEW file plays: not the same as last time, not empty, of the right length, fetched for that hour; Hertzion tries again every minute, and if none comes the backup plays (or nothing) and you get an alert.",
-  "el": "Λήψεις αρχείων (Προγραμματισμός → Ενέργειες σε ώρα → Λήψεις αρχείων): ειδήσεις ή οποιοδήποτε αρχείο από διεύθυνση web ή FTP, που κατεβαίνει λίγα λεπτά πριν από την ώρα και παίζει από μια ροή ώρας (στοιχείο Αρχείο, με μουσικό χαλί αν θέλετε). Παίζει μόνο ΝΕΟ αρχείο: όχι το ίδιο με την προηγούμενη φορά, όχι άδειο, με σωστή διάρκεια, κατεβασμένο για εκείνη την ώρα· το Hertzion ξαναπροσπαθεί κάθε λεπτό, κι αν δεν έρθει παίζει το εφεδρικό (ή τίποτα) και λαμβάνετε ειδοποίηση."
+  "en": "A clearer Menu: Categories and rotation has its own place under Libraries; Time announcements is a tab of Audio files, Voice tracking of Running order, Charts and to buy of Music report; every Menu entry shows its tabs as small links.",
+  "el": "Πιο καθαρό Μενού: οι Κατηγορίες και εναλλαγή έχουν δική τους θέση στις Βιβλιοθήκες· η Αναγγελία ώρας είναι καρτέλα των Αρχείων ήχου, οι Εκφωνήσεις της Σειράς μετάδοσης, τα Charts και για αγορά της Αναφοράς μουσικής· κάθε επιλογή του Μενού δείχνει τις καρτέλες της ως μικρούς συνδέσμους."
  }
 }
