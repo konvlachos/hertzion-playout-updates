@@ -1,8 +1,8 @@
 {
- "version": "2.1.5.1",
+ "version": "2.1.5.3",
  "date": "2026-12-17",
  "notes": {
-  "en": "A clearer Menu: Categories and rotation has its own place under Libraries; Time announcements is a tab of Audio files, Voice tracking of Running order, Charts and to buy of Music report; every Menu entry shows its tabs as small links.",
-  "el": "Πιο καθαρό Μενού: οι Κατηγορίες και εναλλαγή έχουν δική τους θέση στις Βιβλιοθήκες· η Αναγγελία ώρας είναι καρτέλα των Αρχείων ήχου, οι Εκφωνήσεις της Σειράς μετάδοσης, τα Charts και για αγορά της Αναφοράς μουσικής· κάθε επιλογή του Μενού δείχνει τις καρτέλες της ως μικρούς συνδέσμους."
+  "en": "The Menu in two columns: On Air with Libraries below it on the left, Scheduling with Reports below it on the right, Settings and tools last across the bottom.",
+  "el": "Το Μενού σε δύο στήλες: αριστερά ο Αέρας με τις Βιβλιοθήκες από κάτω, δεξιά ο Προγραμματισμός με τις Αναφορές από κάτω, και οι Ρυθμίσεις και εργαλεία τελευταίες, σε όλο το πλάτος."
  }
 }
