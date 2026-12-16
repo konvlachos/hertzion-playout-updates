@@ -1,8 +1,8 @@
 {
- "version": "2.1.4.3",
+ "version": "2.1.4.4",
  "date": "2026-12-16",
  "notes": {
-  "en": "Playlist files: “+ New playlist” → “From a playlist file” turns an M3U, M3U8 or PLS list (UTF-8 or Greek Windows text) into a manual playlist, matching each line to a song already in the library — by path, by folder and file name (lists made on another PC work too), by file name or by artist and title, never by a guess — and lists the lines it could not match. “⬇ M3U” saves a manual playlist as an M3U8 file with paths relative to the music folder.",
-  "el": "Αρχεία λιστών: «+ Νέα λίστα» → «Από αρχείο λίστας» κάνει μια λίστα M3U, M3U8 ή PLS (UTF-8 ή ελληνικά Windows) χειροκίνητη λίστα, αντιστοιχίζοντας κάθε γραμμή σε τραγούδι που υπάρχει ήδη στη βιβλιοθήκη — από διαδρομή, από φάκελο και όνομα αρχείου (δουλεύουν και λίστες από άλλον υπολογιστή), από όνομα αρχείου ή από καλλιτέχνη και τίτλο, ποτέ με μαντεψιά — και δείχνει τις γραμμές που δεν βρέθηκαν. Το «⬇ M3U» αποθηκεύει μια χειροκίνητη λίστα ως αρχείο M3U8 με διαδρομές σχετικές με τον φάκελο μουσικής."
+  "en": "News over a music bed: an hour-flow jingle or file item (the news) can have a music bed from a jingle category under it. The bed plays alone for 3 s, goes 14 dB down under the news, and comes back up and fades out 3 s after the news really ends — at whatever length the news file has that hour. A bed at least a minute longer than the news is chosen (the beds take turns); without one the news plays alone.",
+  "el": "Ειδήσεις πάνω σε μουσικό χαλί: ένα στοιχείο jingle ή αρχείου σε ροή ώρας (οι ειδήσεις) μπορεί να έχει από κάτω μουσικό χαλί από μια κατηγορία jingle. Το χαλί παίζει 3 δευτ. μόνο του, χαμηλώνει 14 dB κάτω από τις ειδήσεις, και ανεβαίνει και σβήνει 3 δευτ. αφού τελειώσουν πραγματικά οι ειδήσεις — όποια διάρκεια κι αν έχει το αρχείο των ειδήσεων εκείνη την ώρα. Επιλέγεται χαλί τουλάχιστον ένα λεπτό μεγαλύτερο από τις ειδήσεις (τα χαλιά εναλλάσσονται)· χωρίς τέτοιο, οι ειδήσεις παίζουν μόνες τους."
  }
 }
