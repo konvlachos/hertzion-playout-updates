@@ -1,8 +1,8 @@
 {
- "version": "2.1.2",
+ "version": "2.1.2.1",
  "date": "2026-12-16",
  "notes": {
-  "en": "Listeners: how many listen to the station's stream. Now on the On Air top bar and on the Menu; Reports → Listeners shows a day hour by hour (the most at the same time and the average) and the last 30 days. Counted once a minute on Hertzion's own stream server and kept as long as the history.",
-  "el": "Ακροατές: πόσοι ακούν το stream του σταθμού. Ο αριθμός τώρα φαίνεται πάνω στο Στον αέρα και στο Μενού· οι Αναφορές → Ακροατές δείχνουν μια ημέρα ώρα προς ώρα (οι περισσότεροι ταυτόχρονα και ο μέσος όρος) και τις τελευταίες 30 ημέρες. Μετριούνται κάθε λεπτό στον δικό του server του Hertzion και κρατούνται όσο και το ιστορικό."
+  "en": "Song story: the new ❓ button on a song in On Air and in the Running order tells why Hertzion chose it — what the hour flow asked for, whether something had to be let go because nothing matched, whether a separation rule was relaxed, how many songs passed, where it stood in the rotation, when it last played and how often in the last 7 days. Songs scheduled from now on have a story; older ones say so. Also: the Listeners report no longer cuts off the last day of the 30-day chart when there are no numbers yet.",
+  "el": "Ιστορία τραγουδιού: το νέο κουμπί ❓ σε ένα τραγούδι στο «Στον αέρα» και στη Σειρά μετάδοσης λέει γιατί το διάλεξε το Hertzion — τι ζητούσε η ροή ώρας, αν χρειάστηκε να αφήσει κάτι επειδή τίποτα δεν ταίριαζε, αν χαλάρωσε κάποιος κανόνας απόστασης, πόσα τραγούδια πέρασαν, πού βρισκόταν στην εναλλαγή, πότε έπαιξε τελευταία φορά και πόσες φορές τις τελευταίες 7 ημέρες. Τα τραγούδια που προγραμματίζονται από τώρα έχουν ιστορία· τα παλαιότερα το λένε. Επίσης: η αναφορά Ακροατών δεν κόβει πια την τελευταία ημέρα του γραφήματος 30 ημερών όταν δεν υπάρχουν ακόμη αριθμοί."
  }
 }
