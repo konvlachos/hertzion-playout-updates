@@ -1,8 +1,8 @@
 {
- "version": "2.1.4.4",
+ "version": "2.1.4.5",
  "date": "2026-12-16",
  "notes": {
-  "en": "News over a music bed: an hour-flow jingle or file item (the news) can have a music bed from a jingle category under it. The bed plays alone for 3 s, goes 14 dB down under the news, and comes back up and fades out 3 s after the news really ends — at whatever length the news file has that hour. A bed at least a minute longer than the news is chosen (the beds take turns); without one the news plays alone.",
-  "el": "Ειδήσεις πάνω σε μουσικό χαλί: ένα στοιχείο jingle ή αρχείου σε ροή ώρας (οι ειδήσεις) μπορεί να έχει από κάτω μουσικό χαλί από μια κατηγορία jingle. Το χαλί παίζει 3 δευτ. μόνο του, χαμηλώνει 14 dB κάτω από τις ειδήσεις, και ανεβαίνει και σβήνει 3 δευτ. αφού τελειώσουν πραγματικά οι ειδήσεις — όποια διάρκεια κι αν έχει το αρχείο των ειδήσεων εκείνη την ώρα. Επιλέγεται χαλί τουλάχιστον ένα λεπτό μεγαλύτερο από τις ειδήσεις (τα χαλιά εναλλάσσονται)· χωρίς τέτοιο, οι ειδήσεις παίζουν μόνες τους."
+  "en": "A category added or renamed to a name that exists already now says so (“a category with this name exists already”) instead of a server error; the same for other entries that must be unique.",
+  "el": "Μια κατηγορία που προστίθεται ή μετονομάζεται σε όνομα που υπάρχει ήδη το λέει πλέον («υπάρχει ήδη κατηγορία με αυτό το όνομα») αντί για σφάλμα διακομιστή· το ίδιο και για άλλες καταχωρίσεις που πρέπει να είναι μοναδικές."
  }
 }
