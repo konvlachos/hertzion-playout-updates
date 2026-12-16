@@ -1,8 +1,8 @@
 {
- "version": "2.1.4.8",
+ "version": "2.1.5",
  "date": "2026-12-16",
  "notes": {
-  "en": "The Menu is shorter: related pages are now tabs of one entry — Weekly schedule with Special days, Timed actions with Rebroadcasts and recordings, What was broadcast with the Royalty report, Settings with Station administration, Help with About. The top bar is back to On Air and Menu. Old links still open the right tab.",
-  "el": "Το Μενού είναι πιο σύντομο: οι σχετικές σελίδες είναι πλέον καρτέλες μίας επιλογής — Εβδομαδιαίο πλάνο με Ειδικές ημέρες, Ενέργειες σε ώρα με Αναμεταδόσεις και ηχογραφήσεις, Τι μεταδόθηκε με Αναφορές δικαιωμάτων, Ρυθμίσεις με Διαχείριση σταθμών, Βοήθεια με Σχετικά. Η πάνω μπάρα έχει ξανά Στον αέρα και Μενού. Οι παλιοί σύνδεσμοι ανοίγουν τη σωστή καρτέλα."
+  "en": "Downloads (Scheduling → Timed actions → Downloads): news or any file from a web or FTP address, fetched a few minutes before the hour and played from an hour flow (File item, with a music bed if you like). Only a NEW file plays: not the same as last time, not empty, of the right length, fetched for that hour; Hertzion tries again every minute, and if none comes the backup plays (or nothing) and you get an alert.",
+  "el": "Λήψεις αρχείων (Προγραμματισμός → Ενέργειες σε ώρα → Λήψεις αρχείων): ειδήσεις ή οποιοδήποτε αρχείο από διεύθυνση web ή FTP, που κατεβαίνει λίγα λεπτά πριν από την ώρα και παίζει από μια ροή ώρας (στοιχείο Αρχείο, με μουσικό χαλί αν θέλετε). Παίζει μόνο ΝΕΟ αρχείο: όχι το ίδιο με την προηγούμενη φορά, όχι άδειο, με σωστή διάρκεια, κατεβασμένο για εκείνη την ώρα· το Hertzion ξαναπροσπαθεί κάθε λεπτό, κι αν δεν έρθει παίζει το εφεδρικό (ή τίποτα) και λαμβάνετε ειδοποίηση."
  }
 }
