@@ -1,8 +1,8 @@
 {
- "version": "2.1.2.1",
+ "version": "2.1.2.2",
  "date": "2026-12-16",
  "notes": {
-  "en": "Song story: the new ❓ button on a song in On Air and in the Running order tells why Hertzion chose it — what the hour flow asked for, whether something had to be let go because nothing matched, whether a separation rule was relaxed, how many songs passed, where it stood in the rotation, when it last played and how often in the last 7 days. Songs scheduled from now on have a story; older ones say so. Also: the Listeners report no longer cuts off the last day of the 30-day chart when there are no numbers yet.",
-  "el": "Ιστορία τραγουδιού: το νέο κουμπί ❓ σε ένα τραγούδι στο «Στον αέρα» και στη Σειρά μετάδοσης λέει γιατί το διάλεξε το Hertzion — τι ζητούσε η ροή ώρας, αν χρειάστηκε να αφήσει κάτι επειδή τίποτα δεν ταίριαζε, αν χαλάρωσε κάποιος κανόνας απόστασης, πόσα τραγούδια πέρασαν, πού βρισκόταν στην εναλλαγή, πότε έπαιξε τελευταία φορά και πόσες φορές τις τελευταίες 7 ημέρες. Τα τραγούδια που προγραμματίζονται από τώρα έχουν ιστορία· τα παλαιότερα το λένε. Επίσης: η αναφορά Ακροατών δεν κόβει πια την τελευταία ημέρα του γραφήματος 30 ημερών όταν δεν υπάρχουν ακόμη αριθμοί."
+  "en": "RDS line on On Air: under the song, what the radios show right now — the station name in an 8-character radio display (changing word by word when the name changes) and the RadioText, with TA while a traffic announcement is on. If an RDS encoder gets the now-playing text, the line shows the last text sent and when, and warns if it was not delivered. With the off-air check on an FM-DX receiver, a second line shows what the receiver really decodes from the air, with ✓ when the name is right. The ⚙ opens the RDS settings.",
+  "el": "Γραμμή RDS στο On Air: κάτω από το τραγούδι, τι δείχνουν τα ραδιόφωνα αυτή τη στιγμή — το όνομα του σταθμού σε οθόνη ραδιοφώνου 8 χαρακτήρων (αλλάζει λέξη-λέξη όταν το όνομα είναι μεταβαλλόμενο) και το RadioText, με TA όσο είναι ανοιχτή η ανακοίνωση κίνησης. Αν ένας κωδικοποιητής RDS παίρνει το κείμενο «Παίζει τώρα», η γραμμή δείχνει το τελευταίο κείμενο που στάλθηκε και πότε, και προειδοποιεί αν δεν παραδόθηκε. Με τον έλεγχο εκπομπής σε δέκτη FM-DX, μια δεύτερη γραμμή δείχνει τι πιάνει πραγματικά ο δέκτης από τον αέρα, με ✓ όταν το όνομα είναι σωστό. Το ⚙ ανοίγει τις ρυθμίσεις RDS."
  }
 }
