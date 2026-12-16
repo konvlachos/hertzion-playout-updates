@@ -1,8 +1,8 @@
 {
- "version": "2.1.4.2",
+ "version": "2.1.4.3",
  "date": "2026-12-16",
  "notes": {
-  "en": "Break opener and closer: Commercials → Ad break times → a jingle category for the break’s opener and one for its closer. They play before the first ad and after the last, only when the break has ads (an empty break leaves no jingle hanging), in fixed breaks and in the breaks of hour flows, and move with the break when it is moved to its time on air.",
-  "el": "Εισαγωγή και κλείσιμο διαλείμματος: Διαφημίσεις → Ώρες διαφημιστικών διαλειμμάτων → μια κατηγορία jingle για την εισαγωγή του διαλείμματος και μία για το κλείσιμό του. Παίζουν πριν από την πρώτη διαφήμιση και μετά την τελευταία, μόνο όταν το διάλειμμα έχει διαφημίσεις (ένα άδειο διάλειμμα δεν αφήνει jingle στον αέρα), στα σταθερά διαλείμματα και στα διαλείμματα των ροών ώρας, και μετακινούνται μαζί με το διάλειμμα όταν αυτό πηγαίνει στην ώρα του."
+  "en": "Playlist files: “+ New playlist” → “From a playlist file” turns an M3U, M3U8 or PLS list (UTF-8 or Greek Windows text) into a manual playlist, matching each line to a song already in the library — by path, by folder and file name (lists made on another PC work too), by file name or by artist and title, never by a guess — and lists the lines it could not match. “⬇ M3U” saves a manual playlist as an M3U8 file with paths relative to the music folder.",
+  "el": "Αρχεία λιστών: «+ Νέα λίστα» → «Από αρχείο λίστας» κάνει μια λίστα M3U, M3U8 ή PLS (UTF-8 ή ελληνικά Windows) χειροκίνητη λίστα, αντιστοιχίζοντας κάθε γραμμή σε τραγούδι που υπάρχει ήδη στη βιβλιοθήκη — από διαδρομή, από φάκελο και όνομα αρχείου (δουλεύουν και λίστες από άλλον υπολογιστή), από όνομα αρχείου ή από καλλιτέχνη και τίτλο, ποτέ με μαντεψιά — και δείχνει τις γραμμές που δεν βρέθηκαν. Το «⬇ M3U» αποθηκεύει μια χειροκίνητη λίστα ως αρχείο M3U8 με διαδρομές σχετικές με τον φάκελο μουσικής."
  }
 }
