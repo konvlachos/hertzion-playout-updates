@@ -1,8 +1,8 @@
 {
- "version": "2.1.4.6",
+ "version": "2.1.4.7",
  "date": "2026-12-16",
  "notes": {
-  "en": "The licence agreement now names the licensor in full (address in Livadeia, VAT number, contact e-mail) and the courts of Livadeia. Still version 1.0: a station that accepted it does not have to accept it again.",
-  "el": "Η σύμβαση άδειας αναφέρει πλέον πλήρως τον δικαιοπάροχο (διεύθυνση στη Λιβαδειά, ΑΦΜ, e-mail επικοινωνίας) και τα δικαστήρια της Λιβαδειάς. Παραμένει έκδοση 1.0: ένας σταθμός που την έχει αποδεχτεί δεν χρειάζεται να την αποδεχτεί ξανά."
+  "en": "A Settings button on the top bar, next to On Air and Menu: one click to the settings from any page (shown to those allowed to change them).",
+  "el": "Κουμπί Ρυθμίσεις στην πάνω μπάρα, δίπλα στα Στον αέρα και Μενού: ένα κλικ στις ρυθμίσεις από κάθε σελίδα (εμφανίζεται σε όσους επιτρέπεται να τις αλλάζουν)."
  }
 }
