@@ -1,8 +1,8 @@
 {
- "version": "2.1.5.3",
+ "version": "2.1.5.4",
  "date": "2026-12-17",
  "notes": {
-  "en": "The Menu in two columns: On Air with Libraries below it on the left, Scheduling with Reports below it on the right, Settings and tools last across the bottom.",
-  "el": "Το Μενού σε δύο στήλες: αριστερά ο Αέρας με τις Βιβλιοθήκες από κάτω, δεξιά ο Προγραμματισμός με τις Αναφορές από κάτω, και οι Ρυθμίσεις και εργαλεία τελευταίες, σε όλο το πλάτος."
+  "en": "A simpler Menu: six groups in two columns — On Air, Schedule, Music and Commercials, Reports, Settings, About / Tools — and eleven tiles with one short line each. Pages that belong together open as tabs inside their tile: Hours and week (Hour flows, Weekly schedule, Special days), Broadcast log (What was broadcast, Air logger, Royalty report), Music and listeners (Music report, Charts and to buy, Listeners); Playlists are a tab of Audio files.",
+  "el": "Πιο απλό Μενού: έξι ομάδες σε δύο στήλες — Στον αέρα, Πρόγραμμα, Μουσική και διαφημίσεις, Αναφορές, Ρυθμίσεις, Σχετικά / Εργαλεία — και έντεκα επιλογές με μία σύντομη γραμμή η καθεμία. Οι σελίδες που πάνε μαζί ανοίγουν ως καρτέλες μέσα στην επιλογή τους: Ώρες και εβδομάδα (Ροές ώρας, Εβδομαδιαίο πλάνο, Ειδικές μέρες), Ημερολόγιο μετάδοσης (Τι μεταδόθηκε, Καταγραφή αέρα, Αναφορά πνευματικών δικαιωμάτων), Μουσική και ακροατές (Αναφορά μουσικής, Charts και για αγορά, Ακροατές)· οι Λίστες είναι καρτέλα των Αρχείων ήχου."
  }
 }
