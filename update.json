@@ -1,8 +1,8 @@
 {
- "version": "2.1.5.4",
+ "version": "2.1.5.5",
  "date": "2026-12-17",
  "notes": {
-  "en": "A simpler Menu: six groups in two columns — On Air, Schedule, Music and Commercials, Reports, Settings, About / Tools — and eleven tiles with one short line each. Pages that belong together open as tabs inside their tile: Hours and week (Hour flows, Weekly schedule, Special days), Broadcast log (What was broadcast, Air logger, Royalty report), Music and listeners (Music report, Charts and to buy, Listeners); Playlists are a tab of Audio files.",
-  "el": "Πιο απλό Μενού: έξι ομάδες σε δύο στήλες — Στον αέρα, Πρόγραμμα, Μουσική και διαφημίσεις, Αναφορές, Ρυθμίσεις, Σχετικά / Εργαλεία — και έντεκα επιλογές με μία σύντομη γραμμή η καθεμία. Οι σελίδες που πάνε μαζί ανοίγουν ως καρτέλες μέσα στην επιλογή τους: Ώρες και εβδομάδα (Ροές ώρας, Εβδομαδιαίο πλάνο, Ειδικές μέρες), Ημερολόγιο μετάδοσης (Τι μεταδόθηκε, Καταγραφή αέρα, Αναφορά πνευματικών δικαιωμάτων), Μουσική και ακροατές (Αναφορά μουσικής, Charts και για αγορά, Ακροατές)· οι Λίστες είναι καρτέλα των Αρχείων ήχου."
+  "en": "Commercials and jingles get the file-quality check that songs have: a copy whose highs were cut at 16 kHz is found once, in the background. Audio files → Problem files shows Music, Commercials and Jingles apart, each with its own count, its own advice and its own Measure these again. Nothing changes on air. The Menu shows Music and Commercials as two groups: Music (Audio files, Categories and rotation) under On Air, Commercials beside it, Schedule and Reports on the right of On Air.",
+  "el": "Τα διαφημιστικά και τα jingles περνούν τον ίδιο έλεγχο ποιότητας αρχείου με τα τραγούδια: ένα αντίγραφο με τα πρίμα κομμένα στα 16 kHz εντοπίζεται μία φορά, στο παρασκήνιο. Τα Αρχεία ήχου → Προβληματικά αρχεία δείχνουν χωριστά Μουσική, Διαφημίσεις και Jingles, το καθένα με δικό του πλήθος, δική του συμβουλή και δική του Νέα μέτρηση. Στον αέρα δεν αλλάζει τίποτα. Το Μενού δείχνει τη Μουσική και τις Διαφημίσεις ως δύο ομάδες: η Μουσική (Αρχεία ήχου, Κατηγορίες και εναλλαγή) κάτω από το «Στον αέρα», οι Διαφημίσεις δίπλα της, το Πρόγραμμα και οι Αναφορές δεξιά από το «Στον αέρα»."
  }
 }
