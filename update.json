@@ -1,8 +1,8 @@
 {
- "version": "2.2.6",
+ "version": "2.2.7",
  "date": "2026-12-19",
  "notes": {
-  "en": "Internet streaming (Icecast) is out of Playout: the stream is the work of the program that makes the sound, the separate Hertzion Sound Processor or another one; the DSP output sends it the titles too. The built-in stream on port 8701, the stream servers, the stream addresses and the Listeners report are gone. Listen, the air logger and “Record now” take the program straight from the sound engine; their quality is set in the Air logger. The stream alarm watches the addresses you write. Website files: NowOnAir.txt, NowOnAir.xml, AirPlayNext.xml and AirPlayHistory.xml can be read straight from Hertzion, at /public/recent/NowOnAir.xml and so on, without a password (Settings → RDS and now playing).",
-  "el": "Η μετάδοση στο internet (Icecast) βγήκε από το Playout: το stream είναι δουλειά του προγράμματος που φτιάχνει τον ήχο, του ξεχωριστού Hertzion Sound Processor ή άλλου· η έξοδος DSP του στέλνει και τους τίτλους. Το ενσωματωμένο stream στη θύρα 8701, οι servers, οι διευθύνσεις stream και η αναφορά Ακροατές έφυγαν. Η Ακρόαση, η Ηχογράφηση αέρα και η «Ηχογράφηση τώρα» παίρνουν το πρόγραμμα κατευθείαν από τη μηχανή ήχου· η ποιότητά τους ορίζεται στην Ηχογράφηση αέρα. Ο συναγερμός stream παρακολουθεί τις διευθύνσεις που γράφετε. Αρχεία για ιστοσελίδα: τα NowOnAir.txt, NowOnAir.xml, AirPlayNext.xml και AirPlayHistory.xml διαβάζονται κατευθείαν από το Hertzion, στο /public/recent/NowOnAir.xml κ.ο.κ., χωρίς κωδικό (Ρυθμίσεις → RDS και «Παίζει τώρα»)."
+  "en": "You choose how many songs your website reads: Settings → RDS and now playing has two new numbers, previous songs and coming songs, each from 0 to 10,000, for AirPlayHistory.xml and AirPlayNext.xml. Next to each it shows how many there are. Songs of another day carry their date. The public “recently played” page also goes up to 10,000 songs.",
+  "el": "Επιλέγετε πόσα τραγούδια διαβάζει το site σας: στις Ρυθμίσεις → RDS και τι παίζει τώρα υπάρχουν δύο νέοι αριθμοί, προηγούμενα και επόμενα τραγούδια, από 0 έως 10.000 το καθένα, για τα AirPlayHistory.xml και AirPlayNext.xml. Δίπλα σε κάθε αριθμό φαίνεται πόσα υπάρχουν. Τα τραγούδια άλλης ημέρας έχουν και την ημερομηνία τους. Και η δημόσια σελίδα «τι έπαιξε» φτάνει πλέον έως 10.000 τραγούδια."
  }
 }
