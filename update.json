@@ -1,8 +1,8 @@
 {
- "version": "2.3.2",
+ "version": "2.3.3",
  "date": "2026-12-24",
  "notes": {
-  "en": "Cleaner pages: the last words of the old sound processor are gone (RDS on the Settings tile, Less ↔ More in the On Air loudness hint, 34 hints for sound controls that no longer exist). About lists the now-playing files instead of RDS.",
-  "el": "Πιο καθαρές σελίδες: έφυγαν τα τελευταία κείμενα του παλιού επεξεργαστή ήχου (RDS στο πλακίδιο Ρυθμίσεις, Less ↔ More στη βοήθεια έντασης του On Air, 34 βοήθειες για ρυθμίσεις ήχου που δεν υπάρχουν πια). Το About δείχνει τα αρχεία «παίζει τώρα» αντί για RDS."
+  "en": "Shorter pages: Help topics start closed, About shows the last 10 versions, the hourly loudness table the last 12 hours and the off-air monitor the latest 10 events (each with Show all). The clock alert: 0 now means the default 1 s (it warned at 0.4 s). The separate sound program is called by its name, Hertzion Sound Automation; Stereo Tool and RDS left Help.",
+  "el": "Πιο σύντομες σελίδες: η Βοήθεια ανοίγει με τα θέματα κλειστά, το Σχετικά δείχνει τις 10 τελευταίες εκδόσεις, ο ωριαίος πίνακας έντασης τις 12 τελευταίες ώρες και ο έλεγχος εκπομπής τα 10 πιο πρόσφατα συμβάντα (με Εμφάνιση όλων). Ειδοποίηση ρολογιού: το 0 σημαίνει πλέον την προεπιλογή 1 s (ειδοποιούσε στα 0,4 s). Το ξεχωριστό πρόγραμμα ήχου λέγεται με το όνομά του, Hertzion Sound Automation· Stereo Tool και RDS έφυγαν από τη Βοήθεια."
  }
 }
