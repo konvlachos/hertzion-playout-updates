@@ -1,8 +1,8 @@
 {
- "version": "2.3.5",
+ "version": "2.3.6",
  "date": "2026-12-25",
  "notes": {
-  "en": "Old settings cleared: 142 settings that no part of Playout reads any more (the built-in sound and the external processor, MPX, RDS, the now-playing pushes, the old streams and the markers of finished upgrades) are removed at start, with any old processor licence key. The DSP output now counts the program it had to drop when Hertzion Sound Automation fell behind: Settings → Sound cards shows it, and the dot of the outputs turns yellow.",
-  "el": "Καθαρίστηκαν οι παλιές ρυθμίσεις: 142 ρυθμίσεις που δεν διαβάζει πια κανένα μέρος του Playout (ο ενσωματωμένος ήχος και ο εξωτερικός επεξεργαστής, MPX, RDS, οι αποστολές του τώρα παίζει, τα παλιά streams και τα σημάδια ολοκληρωμένων αναβαθμίσεων) διαγράφονται στην εκκίνηση, μαζί με κάθε παλιό κλειδί άδειας επεξεργαστή. Η έξοδος DSP μετρά πλέον το πρόγραμμα που χρειάστηκε να πετάξει όταν το Hertzion Sound Automation έμεινε πίσω: φαίνεται στις Ρυθμίσεις → Κάρτες ήχου, και η τελεία των εξόδων γίνεται κίτρινη."
+  "en": "Pages that say only what is true: the Menu says when the library is empty or nothing is on air instead of \"Everything works\", the off-air history says when its check is off, the System page says when no output is running, and the fixed-minute inserts say when there is no hour flow yet. Dates and numbers follow the page's language, day first; running time reads in days, hours and minutes. No failed request for a missing logo, no empty loudness mark in the library, the setup tips keep the gap after their icon, and About no longer credits a sound program that Playout does not include.",
+  "el": "Σελίδες που λένε μόνο ό,τι ισχύει: το Μενού λέει πότε η βάση είναι άδεια ή δεν παίζει τίποτα στον αέρα αντί για «Όλα λειτουργούν», το ιστορικό του ελέγχου εκπομπής λέει πότε ο έλεγχος είναι κλειστός, η σελίδα Σύστημα λέει πότε δεν λειτουργεί καμία έξοδος και τα σταθερά ένθετα λένε πότε δεν υπάρχει ακόμη ροή ώρας. Οι ημερομηνίες και οι αριθμοί ακολουθούν τη γλώσσα της σελίδας, με την ημέρα πρώτα· ο χρόνος λειτουργίας γράφεται σε ημέρες, ώρες και λεπτά. Κανένα αποτυχημένο αίτημα για λογότυπο που λείπει, κανένα άδειο σημάδι έντασης στη βάση, οι συμβουλές του οδηγού κρατούν το κενό μετά το εικονίδιο, και το Σχετικά δεν αναφέρει πια ένα πρόγραμμα ήχου που δεν περιέχεται στο Playout."
  }
 }
