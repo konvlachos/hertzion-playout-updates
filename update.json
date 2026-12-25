@@ -1,8 +1,8 @@
 {
- "version": "2.3.4",
+ "version": "2.3.5",
  "date": "2026-12-25",
  "notes": {
-  "en": "After a database interruption, Playout records each start once so a commercial is counted once in billing. Invalid DSP title formats are rejected. Older invalid settings fall back to artist and title.",
-  "el": "Μετά από διακοπή της βάσης δεδομένων κάθε έναρξη καταγράφεται μία φορά, ώστε το διαφημιστικό να χρεώνεται μία φορά. Οι λανθασμένες μορφές τίτλου DSP απορρίπτονται. Για παλιές μη έγκυρες ρυθμίσεις χρησιμοποιούνται ο καλλιτέχνης και ο τίτλος."
+  "en": "Old settings cleared: 142 settings that no part of Playout reads any more (the built-in sound and the external processor, MPX, RDS, the now-playing pushes, the old streams and the markers of finished upgrades) are removed at start, with any old processor licence key. The DSP output now counts the program it had to drop when Hertzion Sound Automation fell behind: Settings → Sound cards shows it, and the dot of the outputs turns yellow.",
+  "el": "Καθαρίστηκαν οι παλιές ρυθμίσεις: 142 ρυθμίσεις που δεν διαβάζει πια κανένα μέρος του Playout (ο ενσωματωμένος ήχος και ο εξωτερικός επεξεργαστής, MPX, RDS, οι αποστολές του τώρα παίζει, τα παλιά streams και τα σημάδια ολοκληρωμένων αναβαθμίσεων) διαγράφονται στην εκκίνηση, μαζί με κάθε παλιό κλειδί άδειας επεξεργαστή. Η έξοδος DSP μετρά πλέον το πρόγραμμα που χρειάστηκε να πετάξει όταν το Hertzion Sound Automation έμεινε πίσω: φαίνεται στις Ρυθμίσεις → Κάρτες ήχου, και η τελεία των εξόδων γίνεται κίτρινη."
  }
 }
