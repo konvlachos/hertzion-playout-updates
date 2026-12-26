@@ -1,8 +1,8 @@
 {
- "version": "2.3.11",
+ "version": "2.3.12",
  "date": "2026-12-26",
  "notes": {
-  "en": "Music rotation now counts songs inside timed hour flows before choosing the next song. Short artist names count in joint credits. The spring clock change skips the missing hour.",
-  "el": "Η εναλλαγή τραγουδιών υπολογίζει και τα τραγούδια των προγραμματισμένων ροών πριν επιλέξει το επόμενο. Υπολογίζονται και τα σύντομα ονόματα στις συνεργασίες. Η ανύπαρκτη ώρα κατά τη μετάβαση στη θερινή ώρα παραλείπεται."
+  "en": "The Schedule now holds everything that decides what plays: Hours and week, Categories and rotation (moved from Music) and Programs and events (was Timed actions), which has four tabs: At a set time, Playlists (moved from Audio files), Rebroadcasts and recordings, Downloads. Music keeps the audio files. Old addresses still open the right page. On the Menu every tile shows its pages as buttons that open them directly (before, only a tooltip named them). In Greek the top bar no longer runs off the edge of a 1366-pixel screen.",
+  "el": "Το Πρόγραμμα έχει τώρα όλα όσα ορίζουν τι παίζει: Ώρες και εβδομάδα, Κατηγορίες και εναλλαγή (από τη Μουσική) και Εκπομπές και γεγονότα (πριν Ενέργειες σε ώρα), με τέσσερις καρτέλες: Σε ορισμένη ώρα, Λίστες (από τα Αρχεία ήχου), Αναμεταδόσεις και ηχογραφήσεις, Λήψεις αρχείων. Η Μουσική κρατά τα αρχεία ήχου. Οι παλιές διευθύνσεις ανοίγουν ακόμα τη σωστή σελίδα. Στο Μενού κάθε πλακίδιο δείχνει τις σελίδες του ως κουμπιά που τις ανοίγουν κατευθείαν (πριν τις έλεγε μόνο ένα αναδυόμενο κείμενο). Στα ελληνικά η πάνω μπάρα δεν βγαίνει πια έξω από οθόνη 1366 pixel."
  }
 }
