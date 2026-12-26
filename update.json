@@ -1,8 +1,8 @@
 {
- "version": "2.3.13",
+ "version": "2.3.14",
  "date": "2026-12-26",
  "notes": {
-  "en": "The Menu in three columns: daily work on the left (On Air, Music, Commercials), the Schedule down the middle, and the office on the right (Reports, Settings, About / Tools). Reports has two tiles: Broadcast log (What was broadcast, Air logger) and Music and royalties, whose tabs are Music report, Royalty report and Charts and to buy, so the statistics for the music director and the list for the collecting societies sit one click apart. Every page keeps its own address (for example #royalty opens the Royalty report); Help → The Menu and its pages lists them all.",
-  "el": "Το Μενού σε τρεις στήλες: η καθημερινή δουλειά αριστερά (Στον αέρα, Μουσική, Διαφημίσεις), το Πρόγραμμα στη μέση και το γραφείο δεξιά (Αναφορές, Ρυθμίσεις, Σχετικά / Εργαλεία). Οι Αναφορές έχουν δύο πλακίδια: Ημερολόγιο μετάδοσης (Τι μεταδόθηκε, Ηχογράφηση αέρα 24/7) και Μουσική και δικαιώματα, με καρτέλες Αναφορά μουσικής, Αναφορές δικαιωμάτων και Charts και για αγορά, ώστε τα στατιστικά για τον μουσικό παραγωγό και η λίστα για τους οργανισμούς δικαιωμάτων να είναι ένα κλικ μακριά. Κάθε σελίδα κρατά τη δική της διεύθυνση (π.χ. το #royalty ανοίγει τις Αναφορές δικαιωμάτων)· η Βοήθεια → Το Μενού και οι σελίδες του τις δείχνει όλες."
+  "en": "Station administration in plainer words: each station shows its mode as Automatic, Manual or Rebroadcast (the same words as the On Air buttons; Rebroadcast while one is on air), and the Greek texts of the page were rewritten to read naturally.",
+  "el": "Η Διαχείριση σταθμών με πιο απλά λόγια: κάθε σταθμός δείχνει τη λειτουργία του ως Αυτόματο, Χειροκίνητο ή Αναμετάδοση (τις ίδιες λέξεις με τα κουμπιά του Στον αέρα· Αναμετάδοση όσο παίζει μία) και τα ελληνικά της σελίδας ξαναγράφτηκαν για να διαβάζονται φυσικά."
  }
 }
