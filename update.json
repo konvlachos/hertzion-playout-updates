@@ -1,8 +1,8 @@
 {
- "version": "2.3.14",
- "date": "2026-12-26",
+ "version": "2.3.15",
+ "date": "2026-12-27",
  "notes": {
-  "en": "Station administration in plainer words: each station shows its mode as Automatic, Manual or Rebroadcast (the same words as the On Air buttons; Rebroadcast while one is on air), and the Greek texts of the page were rewritten to read naturally.",
-  "el": "Η Διαχείριση σταθμών με πιο απλά λόγια: κάθε σταθμός δείχνει τη λειτουργία του ως Αυτόματο, Χειροκίνητο ή Αναμετάδοση (τις ίδιες λέξεις με τα κουμπιά του Στον αέρα· Αναμετάδοση όσο παίζει μία) και τα ελληνικά της σελίδας ξαναγράφτηκαν για να διαβάζονται φυσικά."
+  "en": "Mixing-desk outputs and better copies. Settings → Sound cards → Mixing desk outputs: each player also plays on a card of its own, so every item gets its own fader on a desk. The songs take Player 1 and Player 2 in turn (the two songs of a mix are never on the same fader), and jingles, sweepers and instant jingles take the Jingles card. The main card and the streams do not change. Play the better copy (Categories and rotation, on by default): when the library has a song twice and the copy picked is a low-quality MP3 (highs cut at 16 kHz), the full-quality copy plays instead, and the two copies count as one song for the separation rules. Problem files lists the low-quality copies most played first, with the good copy that plays instead, and a new import says which new files are low-quality copies.",
+  "el": "Έξοδοι για κονσόλα και καλύτερα αντίγραφα. Ρυθμίσεις → Κάρτες ήχου → Έξοδοι για κονσόλα: κάθε player παίζει και σε δική του κάρτα, ώστε κάθε στοιχείο να έχει δικό του fader στην κονσόλα. Τα τραγούδια παίρνουν εναλλάξ τον Player 1 και τον Player 2 (τα δύο τραγούδια μιας μίξης δεν είναι ποτέ στο ίδιο fader), και τα jingles, τα sweepers και τα instant jingles την κάρτα Jingles. Η κύρια κάρτα και τα streams δεν αλλάζουν. Παίζει το καλύτερο αντίγραφο (Κατηγορίες και εναλλαγή, ενεργό από προεπιλογή): όταν η βιβλιοθήκη έχει ένα τραγούδι δύο φορές και επιλεγεί το MP3 χαμηλής ποιότητας (πρίμα κομμένα στα 16 kHz), παίζει στη θέση του το αντίγραφο πλήρους ποιότητας, και τα δύο αντίγραφα μετράνε ως ένα τραγούδι για τους κανόνες απόστασης. Τα Προβληματικά αρχεία δείχνουν πρώτα τα πιο παιγμένα αντίγραφα χαμηλής ποιότητας, με το καλό αντίγραφο που παίζει στη θέση τους, και μια νέα εισαγωγή λέει ποια νέα αρχεία είναι χαμηλής ποιότητας."
  }
 }
