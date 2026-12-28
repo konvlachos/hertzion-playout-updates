@@ -1,8 +1,8 @@
 {
- "version": "2.3.17",
+ "version": "2.3.18",
  "date": "2026-12-28",
  "notes": {
-  "en": "Hour flow suggestion: choose the station's format (hit station, rock only, the 80s, Greek music, gold, dance or mixed) and Hertzion proposes an hour flow made from your own library: songs by the names of your categories and styles, by years and by language, fast and medium in turn for hits and dance, jingles between them, and for each slot how many songs fit and how often they come back. Making it adds a new hour flow (Schedule → Hours and week → Hour flows → Suggest an hour flow…): your hour flows and the week plan do not change.",
-  "el": "Πρόταση ροής ώρας: διαλέγετε το ύφος του σταθμού (επιτυχίες, μόνο rock, δεκαετία του '80, ελληνική μουσική, παλιές επιτυχίες, dance ή μικτό) και το Hertzion προτείνει μια ροή ώρας από τη δική σας βιβλιοθήκη: τραγούδια με βάση τα ονόματα των κατηγοριών και των στυλ σας, τις χρονιές και τη γλώσσα, γρήγορα και μέτρια εναλλάξ για επιτυχίες και dance, jingles ανάμεσα, και για κάθε θέση πόσα τραγούδια ταιριάζουν και κάθε πότε ξαναπαίζουν. Με τη δημιουργία προστίθεται νέα ροή ώρας (Πρόγραμμα → Ώρες και εβδομάδα → Ροές ώρας → Πρόταση ροής ώρας…): οι ροές σας και το εβδομαδιαίο πλάνο δεν αλλάζουν."
+  "en": "The Studio screen (On Air → ⋯ → Studio screen) opens in a tab of its own, so it can go to a second monitor while the main page stays as it is. Pressed again, the same tab comes back; ✕ or Esc closes the tab.",
+  "el": "Η Οθόνη στούντιο (Στον αέρα → ⋯ → Οθόνη στούντιο) ανοίγει σε δική της καρτέλα, ώστε να πάει σε δεύτερη οθόνη ενώ η κύρια σελίδα μένει όπως είναι. Πατώντας ξανά, επιστρέφει η ίδια καρτέλα· το ✕ ή το Esc κλείνει την καρτέλα."
  }
 }
