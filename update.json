@@ -1,8 +1,8 @@
 {
- "version": "2.3.18",
- "date": "2026-12-28",
+ "version": "2.3.19",
+ "date": "2026-12-29",
  "notes": {
-  "en": "The Studio screen (On Air → ⋯ → Studio screen) opens in a tab of its own, so it can go to a second monitor while the main page stays as it is. Pressed again, the same tab comes back; ✕ or Esc closes the tab.",
-  "el": "Η Οθόνη στούντιο (Στον αέρα → ⋯ → Οθόνη στούντιο) ανοίγει σε δική της καρτέλα, ώστε να πάει σε δεύτερη οθόνη ενώ η κύρια σελίδα μένει όπως είναι. Πατώντας ξανά, επιστρέφει η ίδια καρτέλα· το ✕ ή το Esc κλείνει την καρτέλα."
+  "en": "Safer logins. A new installation without a password is no longer open to whoever reaches it: Hertzion makes a first administrator password, shows it in the log and keeps it in the data folder (first-password.txt) until you choose your own in Settings → Password (the Windows installer always set one, so nothing changes there). A login over https now always gets a secure cookie, and the login page warns when it is opened over plain http from another computer, with a button to the secure page.",
+  "el": "Ασφαλέστερη σύνδεση. Μια νέα εγκατάσταση χωρίς κωδικό δεν είναι πια ανοιχτή σε όποιον τη φτάσει: το Hertzion φτιάχνει έναν πρώτο κωδικό διαχειριστή, τον δείχνει στο αρχείο καταγραφής και τον κρατά στον φάκελο δεδομένων (first-password.txt) μέχρι να διαλέξετε δικό σας στις Ρυθμίσεις → Κωδικός (η εγκατάσταση για Windows έβαζε πάντα κωδικό, οπότε εκεί δεν αλλάζει τίποτα). Μια σύνδεση μέσω https παίρνει πάντα ασφαλές cookie, και η σελίδα σύνδεσης προειδοποιεί όταν ανοίγει μέσω απλού http από άλλον υπολογιστή, με κουμπί προς την ασφαλή σελίδα."
  }
 }
