@@ -1,8 +1,8 @@
 {
- "version": "2.3.24",
+ "version": "2.3.25",
  "date": "2026-12-31",
  "notes": {
-  "en": "Easier pre-listening. ▷ in Search and add now shows the song's waveform with where it starts, its intro and where the next one starts; Start, Intro and Ending jump there, and a click anywhere listens from there. ✓ Mark as pre-listened: a song you listened to and checked shows ✓ in the list (who and when on the mark). Drag a search result onto the list to put it exactly where you drop it.",
-  "el": "Πιο εύκολη προακρόαση. Το ▷ στην Αναζήτηση και προσθήκη δείχνει τώρα την κυματομορφή του τραγουδιού με το πού ξεκινά, την εισαγωγή του και το πού ξεκινά το επόμενο· τα Έναρξη, Εισαγωγή και Τέλος πάνε εκεί, και ένα κλικ οπουδήποτε ακούει από εκεί. ✓ Σήμανση: ακούστηκε πριν: ένα τραγούδι που ακούσατε και ελέγξατε δείχνει ✓ στη λίστα (ποιος και πότε στη σήμανση). Σύρετε ένα αποτέλεσμα αναζήτησης στη λίστα για να μπει ακριβώς εκεί που το αφήνετε."
+  "en": "Music folder: Setup now checks the folder (is it there, how many audio files are in it) and asks again instead of stopping. Settings → System → Music folder shows what the program finds in its folder and how many songs are missing; on Windows a wrong folder is checked and changed right there (a small helper that Setup starts at sign-in does it, with the drives you see in Explorer, then restarts the program), and Find the songs again looks for them in the new folder. Forgot your password? On the login page: choose a new one with a code sent to your recovery e-mail, or with the answer to your own question. Set them under your name ▾ → Password recovery.",
+  "el": "Φάκελος μουσικής: το Setup ελέγχει τώρα τον φάκελο (αν υπάρχει, πόσα αρχεία ήχου έχει) και ρωτά ξανά αντί να σταματά. Οι Ρυθμίσεις → Σύστημα → Φάκελος μουσικής δείχνουν τι βρίσκει το πρόγραμμα στον φάκελό του και πόσα τραγούδια λείπουν· στα Windows ένας λάθος φάκελος ελέγχεται και αλλάζει από εκεί (το κάνει ένας μικρός βοηθός που ξεκινά το Setup με τη σύνδεση, με τις μονάδες που βλέπετε στην Εξερεύνηση, και μετά ξεκινά ξανά το πρόγραμμα), και η Εύρεση των τραγουδιών ξανά τα ψάχνει στον νέο φάκελο. Ξεχάσατε τον κωδικό; Στη σελίδα σύνδεσης: διαλέξτε νέο με κωδικό που στέλνεται στο e-mail επαναφοράς ή με την απάντηση στη δική σας ερώτηση. Ορίζονται στο όνομά σας ▾ → Επαναφορά κωδικού."
  }
 }
