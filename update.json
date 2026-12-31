@@ -1,8 +1,8 @@
 {
- "version": "2.3.23",
+ "version": "2.3.24",
  "date": "2026-12-31",
  "notes": {
-  "en": "Tidier pages: a page title that only repeated the tab chosen right above it is no longer shown twice (its buttons stay). Find a setting lists section and setting names first and leaves the program's messages out.",
-  "el": "Πιο καθαρές σελίδες: ο τίτλος μιας σελίδας που απλώς επαναλάμβανε την καρτέλα ακριβώς από πάνω δεν εμφανίζεται πια δύο φορές (τα κουμπιά του μένουν). Η Εύρεση ρύθμισης δείχνει πρώτα ονόματα ενοτήτων και ρυθμίσεων και αφήνει έξω τα μηνύματα του προγράμματος."
+  "en": "Easier pre-listening. ▷ in Search and add now shows the song's waveform with where it starts, its intro and where the next one starts; Start, Intro and Ending jump there, and a click anywhere listens from there. ✓ Mark as pre-listened: a song you listened to and checked shows ✓ in the list (who and when on the mark). Drag a search result onto the list to put it exactly where you drop it.",
+  "el": "Πιο εύκολη προακρόαση. Το ▷ στην Αναζήτηση και προσθήκη δείχνει τώρα την κυματομορφή του τραγουδιού με το πού ξεκινά, την εισαγωγή του και το πού ξεκινά το επόμενο· τα Έναρξη, Εισαγωγή και Τέλος πάνε εκεί, και ένα κλικ οπουδήποτε ακούει από εκεί. ✓ Σήμανση: ακούστηκε πριν: ένα τραγούδι που ακούσατε και ελέγξατε δείχνει ✓ στη λίστα (ποιος και πότε στη σήμανση). Σύρετε ένα αποτέλεσμα αναζήτησης στη λίστα για να μπει ακριβώς εκεί που το αφήνετε."
  }
 }
