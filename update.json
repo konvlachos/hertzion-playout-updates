@@ -1,8 +1,8 @@
 {
- "version": "2.3.21",
+ "version": "2.3.22",
  "date": "2026-12-31",
  "notes": {
-  "en": "Setup finds a music folder on a network drive (E:\\music) even though Windows hides such drives from programs run as administrator, and it never refuses the folder of the earlier installation: Enter keeps it.",
-  "el": "Η εγκατάσταση βρίσκει τον φάκελο μουσικής σε δικτυακό δίσκο (E:\\music), αν και τα Windows κρύβουν τέτοιους δίσκους από προγράμματα που τρέχουν ως διαχειριστής, και δεν αρνείται ποτέ τον φάκελο της προηγούμενης εγκατάστασης: το Enter τον κρατά."
+  "en": "Easier screens. On Air uses the whole screen from 1400 px wide: what plays, the list and the studio tools side by side. The instant jingles are back on On Air (F1–F12; right-click changes one; Stop). Find and add searches right in the studio column, with Next, At the end, Play now (it asks first) and a preview in this browser. The Menu tiles are as big as what they say. Settings opens on an overview of every section with one line each, and Find a setting goes straight to any setting and marks it; the Station section is in the Settings menu again. The Running order has one toolbar. A page that loads slowly says Loading…, and is never drawn over the page opened after it. Explanations show two lines, with ▾ when there is more.",
+  "el": "Πιο εύκολες οθόνες. Ο Αέρας χρησιμοποιεί όλη την οθόνη από 1400 px πλάτος: τι παίζει, η λίστα και τα εργαλεία του στούντιο δίπλα-δίπλα. Τα πλήκτρα jingles γύρισαν στον Αέρα (F1–F12· δεξί κλικ αλλάζει ένα· Στοπ). Η Εύρεση και προσθήκη ψάχνει μέσα στη στήλη του στούντιο, με Επόμενο, Στο τέλος, Παίξε τώρα (ρωτά πρώτα) και προακρόαση σε αυτόν τον browser. Τα πλακίδια του Μενού έχουν το μέγεθος αυτού που λένε. Οι Ρυθμίσεις ανοίγουν σε μια επισκόπηση όλων των ενοτήτων με μία γραμμή η καθεμία, και η Εύρεση ρύθμισης πηγαίνει κατευθείαν σε οποιαδήποτε ρύθμιση και τη σημαδεύει· η ενότητα Σταθμός είναι ξανά στο μενού των Ρυθμίσεων. Η Σειρά μετάδοσης έχει μία γραμμή εργαλείων. Μια σελίδα που αργεί λέει Φόρτωση… και δεν σχεδιάζεται ποτέ πάνω από τη σελίδα που ανοίχτηκε μετά. Οι εξηγήσεις δείχνουν δύο γραμμές, με ▾ όταν υπάρχουν κι άλλα."
  }
 }
