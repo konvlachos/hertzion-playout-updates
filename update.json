@@ -1,8 +1,8 @@
 {
- "version": "2.3.20",
- "date": "2026-12-30",
+ "version": "2.3.21",
+ "date": "2026-12-31",
  "notes": {
-  "en": "Where songs start and end, by your own levels (Settings → Playback): a song starts at its first sound above −45 dBFS (now −70 to −20: −51 starts on softer intros, −35 skips more of a quiet start) and ends after its last sound above a level you choose, or automatically 15 dB under the song's own loudness as before. A change finds every song's start and end again in the background; songs whose cues were set by hand keep them. The Windows sound bridge hides a break of the sound card: the sound fades out and back in over a few milliseconds instead of two clicks.",
-  "el": "Πού ξεκινούν και πού τελειώνουν τα τραγούδια, με τα δικά σας επίπεδα (Ρυθμίσεις → Αναπαραγωγή): ένα τραγούδι ξεκινά από τον πρώτο ήχο πάνω από −45 dBFS (τώρα −70 έως −20: το −51 ξεκινά από πιο απαλές εισαγωγές, το −35 παραλείπει περισσότερο από μια ήσυχη αρχή) και τελειώνει μετά τον τελευταίο ήχο πάνω από ένα επίπεδο που διαλέγετε, ή αυτόματα 15 dB κάτω από την ένταση του τραγουδιού όπως πριν. Μια αλλαγή βρίσκει ξανά την αρχή και το τέλος κάθε τραγουδιού στο παρασκήνιο· όσα έχουν σημεία ορισμένα με το χέρι τα κρατούν. Η γέφυρα ήχου των Windows κρύβει ένα κόμπιασμα της κάρτας ήχου: ο ήχος σβήνει και ξανανοίγει σε λίγα χιλιοστά του δευτερολέπτου αντί για δύο κλικ."
+  "en": "Setup finds a music folder on a network drive (E:\\music) even though Windows hides such drives from programs run as administrator, and it never refuses the folder of the earlier installation: Enter keeps it.",
+  "el": "Η εγκατάσταση βρίσκει τον φάκελο μουσικής σε δικτυακό δίσκο (E:\\music), αν και τα Windows κρύβουν τέτοιους δίσκους από προγράμματα που τρέχουν ως διαχειριστής, και δεν αρνείται ποτέ τον φάκελο της προηγούμενης εγκατάστασης: το Enter τον κρατά."
  }
 }
